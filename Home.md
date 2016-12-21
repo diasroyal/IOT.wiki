@@ -8,3 +8,5 @@ Our System: Ardeno based air quality detector.
 Components: Ardeno Uno, Shinyei particle detector, LED's.
 Assembly:
 ![](https://github.com/diasroyal/IOT/aqd.jpg)
+Code snap:
+![](https://github.com/diasroyal/IOT/caqd.jpg)
