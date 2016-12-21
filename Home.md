@@ -7,4 +7,4 @@ In today's fast moving world, many cities are facing problems of heavy air pollu
 Our System: Ardeno based air quality detector.
 Components: Ardeno Uno, Shinyei particle detector, LED's.
 Assembly:
-
+![](https://github.com/diasroyal/IOT/aqd.jpg)
